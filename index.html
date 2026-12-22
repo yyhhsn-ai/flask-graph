@@ -12,12 +12,11 @@
             background-color: #f8fafc;
             margin: 0;
             padding: 0;
-            overflow: hidden; /* 크롬북 화면에서 불필요한 스크롤 방지 */
-        }
+            overflow-y: auto;
         /* 캔버스 크기를 반응형으로 조절 */
         canvas {
             max-width: 100%;
-            max-height: 55vh; 
+            max-height: 45vh;
             height: auto;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
             border-radius: 0.5rem;
@@ -31,7 +30,7 @@
         }
     </style>
 </head>
-<body class="h-screen flex flex-col items-center py-2 px-2 text-slate-800 box-border">
+<body class="min-h-screen flex flex-col items-center py-2 px-2 text-slate-800 box-border">
 
     <div class="max-w-4xl w-full h-full flex flex-col justify-between">
         <header class="text-center mb-2 mt-2">
